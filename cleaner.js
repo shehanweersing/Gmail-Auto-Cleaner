@@ -11,3 +11,4 @@ function autoCleanGmail() {
     promoThreads[j].moveToTrash();
   }
 }
+//By Shehan Weerasinghe
